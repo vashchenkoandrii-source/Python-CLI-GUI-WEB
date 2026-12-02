@@ -15,6 +15,24 @@
         "id": 3,
         "text": "Приготувати їжу",
         "deadline": "30.11.2026",
+        "completed": true
+    },
+    {
+        "id": 4,
+        "text": "jknrgke",
+        "deadline": "10.12.2023",
+        "completed": false
+    },
+    {
+        "id": 5,
+        "text": "jhoiihikl",
+        "deadline": "07.01.2027",
+        "completed": false
+    },
+    {
+        "id": 6,
+        "text": "ghfh",
+        "deadline": "12.03.2026",
         "completed": false
     }
 ]

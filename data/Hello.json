@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Перше тестове завдання",
+        "completed": true,
+        "deadline": "15.12.2026",
+        "created_at": "02.12.2026 11:48"
+    },
+    {
+        "id": 2,
+        "title": "здати лабораторну",
+        "completed": false,
+        "deadline": "01.12.2026",
+        "created_at": "02.12.2026 14:59"
+    },
+    {
+        "id": 3,
+        "title": "помити посуд",
+        "completed": false,
+        "deadline": "10.12.2026",
+        "created_at": "02.12.2026 14:59"
+    }
+]
